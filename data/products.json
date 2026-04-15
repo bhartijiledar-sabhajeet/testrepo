@@ -1,0 +1,23 @@
+[
+  {
+    "id": 101,
+    "name": "Laptop Pro",
+    "price": 1299.99,
+    "category": "Electronics",
+    "stock": 50
+  },
+  {
+    "id": 102,
+    "name": "Wireless Mouse",
+    "price": 29.99,
+    "category": "Electronics",
+    "stock": 200
+  },
+  {
+    "id": 103,
+    "name": "Office Chair",
+    "price": 349.99,
+    "category": "Furniture",
+    "stock": 30
+  }
+]
