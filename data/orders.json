@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1001,
+    "user_id": 1,
+    "product_id": 101,
+    "quantity": 1,
+    "total": 1299.99,
+    "status": "delivered",
+    "ordered_at": "2025-03-01"
+  },
+  {
+    "id": 1002,
+    "user_id": 2,
+    "product_id": 102,
+    "quantity": 2,
+    "total": 59.98,
+    "status": "shipped",
+    "ordered_at": "2025-03-15"
+  },
+  {
+    "id": 1003,
+    "user_id": 3,
+    "product_id": 103,
+    "quantity": 1,
+    "total": 349.99,
+    "status": "pending",
+    "ordered_at": "2025-04-01"
+  }
+]
